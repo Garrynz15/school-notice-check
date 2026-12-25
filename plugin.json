@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "school-notice-check",
+  "version": "1.0.0",
+  "description": "Compare school notices, track deadlines and flag pickups that need confirmation.",
+  "author": {"name": "Garry Singh"},
+  "keywords": ["school", "family", "pickup", "deadlines"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "School Notice Check",
+        "shortDescription": "Spot school schedule changes",
+        "longDescription": "Parents and caregivers can compare redacted school notices and family messages, see which dates changed, check deadlines and draft a pickup handover. Works only with material you provide. It cannot verify pickup authority, contact the school, monitor messages or update calendars. Confirm arrangements directly.",
+        "developerName": "Garry Singh",
+        "category": "Productivity",
+        "capabilities": [],
+        "brandColor": "#3047C4",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": ["Compare these notices and flag anything that changed.", "Which pickups still need confirmation? Draft a message for the other caregiver."]
+      }
+    }
+  }
+}
